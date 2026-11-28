@@ -16552,5 +16552,224 @@
     "filing_found": false,
     "recheck": true,
     "assessed_at": "2026-11-28T06:38:05+08:00"
+  },
+  {
+    "accession": "0001045810-26-000088",
+    "cik": "1045810",
+    "company": "NVIDIA CORP",
+    "period_end": "2026-10-25",
+    "period_label": "quarter ended 25 October 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "No filed figure exists yet for the quarter ended 25 October 2026. The quote \"Revenue | $ | 115,844\" is in the release and holds 115,844 USD millions."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "No filed figure exists yet for the quarter ended 25 October 2026. The quote \"Operating income | 77,520\" is in the release and holds 77,520 USD millions."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "No filed figure exists yet for the quarter ended 25 October 2026. The quote \"Net income | $ | 65,287\" is in the release and holds 65,287 USD millions."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "No filed figure exists yet for the quarter ended 25 October 2026. The quote \"Diluted | $ | 2.70\" is in the release and holds 2.70 USD per share."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "No figure can be checked against a 10-Q yet, so scored on the quotes: revenue 115,844, operating income 77,520, net income 65,287 USD millions and diluted EPS 2.70 are in the release and hold their numbers. The 10-Q check is still to come."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are there, and the fourth-quarter guidance (revenue $130.0 billion, plus or minus 3%) is captured with its exact quote."
+      },
+      "S3": {
+        "score": 5,
+        "reason": "Usable as it stands: every quote checks out against the release, and the guidance and four quoted claims are ready; only the 10-Q confirmation remains."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "115,844 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "There is no filed figure yet for the quarter ending 2026-10-25 under Revenues or RevenueFromContractWithCustomerExcludingAssessedTax. The 10-Q (or, for the quarter that ends the fiscal year, the 10-K) may not be filed yet; EPS for that last quarter is never filed on its own; or the company tags this figure another way."
+      },
+      "operating_income": {
+        "extracted": "77,520 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "There is no filed figure yet for the quarter ending 2026-10-25 under OperatingIncomeLoss. The 10-Q (or, for the quarter that ends the fiscal year, the 10-K) may not be filed yet; EPS for that last quarter is never filed on its own; or the company tags this figure another way."
+      },
+      "net_income": {
+        "extracted": "65,287 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "There is no filed figure yet for the quarter ending 2026-10-25 under NetIncomeLoss. The 10-Q (or, for the quarter that ends the fiscal year, the 10-K) may not be filed yet; EPS for that last quarter is never filed on its own; or the company tags this figure another way."
+      },
+      "diluted_eps": {
+        "extracted": "2.70 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "There is no filed figure yet for the quarter ending 2026-10-25 under EarningsPerShareDiluted. The 10-Q (or, for the quarter that ends the fiscal year, the 10-K) may not be filed yet; EPS for that last quarter is never filed on its own; or the company tags this figure another way."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Fundamentals: revenue 115,844 against 57,006 USD millions a year ago (+103.2%) and 96,221 in the previous quarter (+20.4%), as claimed."
+      },
+      "M2": {
+        "verdict": "cannot check",
+        "reason": "Data Center is a segment. The fundamentals hold total revenue only (115,844 USD millions, +103.2% on a year ago), and the saved release gives no earlier Data Center figures, so the 21% and 110% cannot be tested."
+      },
+      "M3": {
+        "verdict": "cannot check",
+        "reason": "A claim about a product and a roadmap. Neither the fundamentals nor the release's tables can test it."
+      },
+      "M4": {
+        "verdict": "matches",
+        "reason": "Outlook, tested on the release's tables, as gross margin is not in the fundamentals: GAAP gross margin was 74.8%, down from 75.0% in the previous quarter, so 71.0% to 72.0% is consistent with the downward trend, though a steeper fall."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Fundamentals: revenue +103.2% and operating income +115.3% on a year ago; operating margin 66.9% against 63.2%. Net income rose only 9.4% on the previous quarter (65,287 against 59,688) and net margin fell 5.7 pts, which the tone leaves out."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 115844,
+        "this_quarter_from": "release",
+        "year_ago": 57006.0,
+        "change_year": 103.2,
+        "previous_quarter": 96221.0,
+        "change_quarter": 20.4
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": 77520,
+        "this_quarter_from": "release",
+        "year_ago": 36010.0,
+        "change_year": 115.3,
+        "previous_quarter": 63734.0,
+        "change_quarter": 21.6
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 65287,
+        "this_quarter_from": "release",
+        "year_ago": 31910.0,
+        "change_year": 104.6,
+        "previous_quarter": 59688.0,
+        "change_quarter": 9.4
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 2.7,
+        "this_quarter_from": "release",
+        "year_ago": 1.3,
+        "change_year": 107.7,
+        "previous_quarter": 2.46,
+        "change_quarter": 9.8
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": 66.91757881288629,
+        "this_quarter_from": "release",
+        "year_ago": 63.16878925025436,
+        "change_year": 3.7,
+        "previous_quarter": 66.23710000935347,
+        "change_quarter": 0.7
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 56.35768792514071,
+        "this_quarter_from": "release",
+        "year_ago": 55.976563870469775,
+        "change_year": 0.4,
+        "previous_quarter": 62.03219671381507,
+        "change_quarter": -5.7
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Revenue rose 20% from the previous quarter and 103% from a year ago, to $115.8 billion.",
+        "quote": "today reported revenue for the third quarter ended October 25, 2026, of $115.8 billion, up 20% from the previous quarter and up 103% from a year ago.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "Data Center revenue rose 21% from the previous quarter and 110% from a year ago.",
+        "quote": "Third-quarter revenue was $107.6 billion, up 21% from the previous quarter and up 110% from a year ago.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The interim CEO says Vera Rubin is off to an explosive start and the roadmap is on track.",
+        "quote": "Vera Rubin is off to an explosive start, our roadmap is on track and our ambition has never been greater.",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "margins",
+        "claim": "GAAP gross margin for the next quarter is expected to fall to between 71.0% and 72.0%.",
+        "quote": "GAAP and non-GAAP gross margins are expected to be between 71.0% and 72.0%.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "positive",
+      "reason": "The interim CEO says the momentum is real, Vera Rubin is off to an explosive start and the company's ambition has never been greater."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-11-29T06:38:10+08:00"
   }
 ]
