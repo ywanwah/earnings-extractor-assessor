@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T10:52:26+08:00",
+  "fetched_at": "2026-12-05T11:04:58+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,91 +16,91 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-20&enddt=2026-12-04",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 169 ms"
+      "detail": "HTTP 200, 59 KB in 453 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-20&enddt=2026-12-04&from=100",
       "ok": true,
-      "detail": "HTTP 200, 48 KB in 55 ms"
+      "detail": "HTTP 200, 48 KB in 561 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 59 ms"
+      "detail": "HTTP 200, 148 KB in 38 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 39 ms"
+      "detail": "HTTP 200, 156 KB in 13 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 37 ms"
+      "detail": "HTTP 200, 153 KB in 13 ms"
     },
     {
       "name": "Ulta Beauty, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 50 ms"
+      "detail": "HTTP 200, 1 KB in 82 ms"
     },
     {
       "name": "Ulta Beauty, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/ulta-ex99d1.htm",
       "ok": true,
-      "detail": "HTTP 200, 455 KB in 95 ms"
+      "detail": "HTTP 200, 455 KB in 118 ms"
     },
     {
       "name": "ARGAN INC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 56 ms"
+      "detail": "HTTP 200, 1 KB in 143 ms"
     },
     {
       "name": "ARGAN INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
       "ok": true,
-      "detail": "HTTP 200, 303 KB in 130 ms"
+      "detail": "HTTP 200, 303 KB in 172 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 69 ms"
+      "detail": "HTTP 200, 3,175 KB in 23 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 54 ms"
+      "detail": "HTTP 200, 4,447 KB in 20 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 55 ms"
+      "detail": "HTTP 200, 2,745 KB in 62 ms"
     },
     {
       "name": "Ulta Beauty, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001403568.json",
       "ok": true,
-      "detail": "HTTP 200, 2,500 KB in 83 ms"
+      "detail": "HTTP 200, 2,500 KB in 62 ms"
     },
     {
       "name": "ARGAN INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100591.json",
       "ok": true,
-      "detail": "HTTP 200, 2,742 KB in 322 ms"
+      "detail": "HTTP 200, 2,742 KB in 89 ms"
     },
     {
       "name": "NVIDIA CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
       "ok": true,
-      "detail": "HTTP 200, 3,997 KB in 93 ms"
+      "detail": "HTTP 200, 3,997 KB in 51 ms"
     }
   ],
   "files": [
