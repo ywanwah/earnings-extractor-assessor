@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T18:53:12+08:00",
+  "fetched_at": "2026-12-11T19:09:08+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,98 +16,98 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-27&enddt=2026-12-11",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 310 ms"
+      "detail": "HTTP 200, 59 KB in 151 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-27&enddt=2026-12-11&from=100",
       "ok": true,
-      "detail": "HTTP 200, 46 KB in 369 ms"
+      "detail": "HTTP 200, 46 KB in 105 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 30 ms"
+      "detail": "HTTP 200, 148 KB in 131 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 23 ms"
+      "detail": "HTTP 200, 156 KB in 97 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 34 ms"
+      "detail": "HTTP 200, 153 KB in 91 ms"
     },
     {
-      "name": "New Concept Energy, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/105744/000121465926014997/index.json",
+      "name": "Phreesia, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1412408/000141240826000269/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 90 ms"
+      "detail": "HTTP 200, 4 KB in 110 ms"
     },
     {
-      "name": "New Concept Energy, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/105744/000121465926014997/ex99_1.htm",
+      "name": "Phreesia, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1412408/000141240826000269/phr-ex991q3fy27.htm",
       "ok": true,
-      "detail": "HTTP 200, 48 KB in 48 ms"
+      "detail": "HTTP 200, 378 KB in 103 ms"
     },
     {
       "name": "Okta, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 21 ms"
+      "detail": "HTTP 200, 1 KB in 83 ms"
     },
     {
       "name": "Okta, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-10312026_ex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 302 KB in 188 ms"
+      "detail": "HTTP 200, 302 KB in 94 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 63 ms"
+      "detail": "HTTP 200, 3,175 KB in 149 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 41 ms"
+      "detail": "HTTP 200, 4,447 KB in 151 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 58 ms"
+      "detail": "HTTP 200, 2,745 KB in 142 ms"
     },
     {
-      "name": "New Concept Energy, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000105744.json",
+      "name": "Phreesia, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001412408.json",
       "ok": true,
-      "detail": "HTTP 200, 1,371 KB in 245 ms"
+      "detail": "HTTP 200, 1,969 KB in 137 ms"
     },
     {
       "name": "Okta, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001660134.json",
       "ok": true,
-      "detail": "HTTP 200, 2,003 KB in 94 ms"
+      "detail": "HTTP 200, 2,003 KB in 140 ms"
     },
     {
       "name": "NVIDIA CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
       "ok": true,
-      "detail": "HTTP 200, 4,049 KB in 30 ms"
+      "detail": "HTTP 200, 4,049 KB in 145 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000105744.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001045810.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001412408.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001660134.json",
     "data.sec.gov_submissions_CIK0001018724.json",
@@ -115,8 +115,8 @@
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "www.sec.gov_Archives_edgar_data_105744_000121465926014997_ex99_1.htm",
-    "www.sec.gov_Archives_edgar_data_105744_000121465926014997_index.json",
+    "www.sec.gov_Archives_edgar_data_1412408_000141240826000269_index.json",
+    "www.sec.gov_Archives_edgar_data_1412408_000141240826000269_phr-ex991q3fy27.htm",
     "www.sec.gov_Archives_edgar_data_1660134_000166013426000086_index.json",
     "www.sec.gov_Archives_edgar_data_1660134_000166013426000086_okta-10312026_ex991.htm"
   ]
