@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-11T19:09:08+08:00",
+  "fetched_at": "2026-12-12T19:00:19+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-27",
-    "end": "2026-12-11",
+    "start": "2026-11-28",
+    "end": "2026-12-12",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
@@ -14,110 +14,110 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-27&enddt=2026-12-11",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-28&enddt=2026-12-12",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 151 ms"
+      "detail": "HTTP 200, 59 KB in 55 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-27&enddt=2026-12-11&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-28&enddt=2026-12-12&from=100",
       "ok": true,
-      "detail": "HTTP 200, 46 KB in 105 ms"
+      "detail": "HTTP 200, 49 KB in 17 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 131 ms"
+      "detail": "HTTP 200, 148 KB in 42 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 97 ms"
+      "detail": "HTTP 200, 156 KB in 20 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 91 ms"
+      "detail": "HTTP 200, 153 KB in 19 ms"
     },
     {
-      "name": "Phreesia, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1412408/000141240826000269/index.json",
+      "name": "Netskope Inc filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/2063196/000119312526485197/index.json",
       "ok": true,
-      "detail": "HTTP 200, 4 KB in 110 ms"
+      "detail": "HTTP 200, 1 KB in 72 ms"
     },
     {
-      "name": "Phreesia, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1412408/000141240826000269/phr-ex991q3fy27.htm",
+      "name": "Netskope Inc press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/2063196/000119312526485197/ntsk-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 378 KB in 103 ms"
+      "detail": "HTTP 200, 1,050 KB in 95 ms"
     },
     {
-      "name": "Okta, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/index.json",
+      "name": "AeroVironment Inc filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 83 ms"
+      "detail": "HTTP 200, 4 KB in 33 ms"
     },
     {
-      "name": "Okta, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-10312026_ex991.htm",
+      "name": "AeroVironment Inc press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-ex99d1.htm",
       "ok": true,
-      "detail": "HTTP 200, 302 KB in 94 ms"
+      "detail": "HTTP 200, 560 KB in 44 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 149 ms"
+      "detail": "HTTP 200, 3,175 KB in 58 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 151 ms"
+      "detail": "HTTP 200, 4,447 KB in 38 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 142 ms"
+      "detail": "HTTP 200, 2,745 KB in 269 ms"
     },
     {
-      "name": "Phreesia, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001412408.json",
+      "name": "Netskope Inc company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002063196.json",
       "ok": true,
-      "detail": "HTTP 200, 1,969 KB in 137 ms"
+      "detail": "HTTP 200, 357 KB in 41 ms"
     },
     {
-      "name": "Okta, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001660134.json",
+      "name": "AeroVironment Inc company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001368622.json",
       "ok": true,
-      "detail": "HTTP 200, 2,003 KB in 140 ms"
+      "detail": "HTTP 200, 3,183 KB in 254 ms"
     },
     {
       "name": "NVIDIA CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
       "ok": true,
-      "detail": "HTTP 200, 4,049 KB in 145 ms"
+      "detail": "HTTP 200, 4,049 KB in 29 ms"
     }
   ],
   "files": [
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001045810.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001412408.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001368622.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001660134.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0002063196.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "www.sec.gov_Archives_edgar_data_1412408_000141240826000269_index.json",
-    "www.sec.gov_Archives_edgar_data_1412408_000141240826000269_phr-ex991q3fy27.htm",
-    "www.sec.gov_Archives_edgar_data_1660134_000166013426000086_index.json",
-    "www.sec.gov_Archives_edgar_data_1660134_000166013426000086_okta-10312026_ex991.htm"
+    "www.sec.gov_Archives_edgar_data_1368622_000110465926135575_avav-ex99d1.htm",
+    "www.sec.gov_Archives_edgar_data_1368622_000110465926135575_index.json",
+    "www.sec.gov_Archives_edgar_data_2063196_000119312526485197_index.json",
+    "www.sec.gov_Archives_edgar_data_2063196_000119312526485197_ntsk-ex99_1.htm"
   ]
 }
