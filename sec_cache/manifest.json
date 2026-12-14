@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T17:29:02+08:00",
+  "fetched_at": "2026-12-14T17:41:18+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,91 +16,91 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-30&enddt=2026-12-14",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 180 ms"
+      "detail": "HTTP 200, 59 KB in 107 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-30&enddt=2026-12-14&from=100",
       "ok": true,
-      "detail": "HTTP 200, 49 KB in 164 ms"
+      "detail": "HTTP 200, 49 KB in 50 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 74 ms"
+      "detail": "HTTP 200, 148 KB in 68 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 77 ms"
+      "detail": "HTTP 200, 156 KB in 43 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 60 ms"
+      "detail": "HTTP 200, 153 KB in 38 ms"
     },
     {
       "name": "Planet Labs PBC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 82 ms"
+      "detail": "HTTP 200, 1 KB in 85 ms"
     },
     {
       "name": "Planet Labs PBC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 1,130 KB in 79 ms"
+      "detail": "HTTP 200, 1,130 KB in 80 ms"
     },
     {
       "name": "Blue Bird Corp filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 68 ms"
+      "detail": "HTTP 200, 1 KB in 83 ms"
     },
     {
       "name": "Blue Bird Corp press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/a2026q4resultsreleaseex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 301 KB in 67 ms"
+      "detail": "HTTP 200, 301 KB in 123 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 529 ms"
+      "detail": "HTTP 200, 3,175 KB in 83 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 171 ms"
+      "detail": "HTTP 200, 4,447 KB in 80 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 124 ms"
+      "detail": "HTTP 200, 2,745 KB in 50 ms"
     },
     {
       "name": "Planet Labs PBC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001836833.json",
       "ok": true,
-      "detail": "HTTP 200, 1,303 KB in 139 ms"
+      "detail": "HTTP 200, 1,303 KB in 170 ms"
     },
     {
       "name": "Blue Bird Corp company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001589526.json",
       "ok": true,
-      "detail": "HTTP 200, 2,692 KB in 150 ms"
+      "detail": "HTTP 200, 2,692 KB in 225 ms"
     },
     {
       "name": "NVIDIA CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
       "ok": true,
-      "detail": "HTTP 200, 4,049 KB in 94 ms"
+      "detail": "HTTP 200, 4,049 KB in 55 ms"
     }
   ],
   "files": [
