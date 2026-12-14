@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-13T17:17:13+08:00",
+  "fetched_at": "2026-12-14T17:29:02+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-29",
-    "end": "2026-12-13",
+    "start": "2026-11-30",
+    "end": "2026-12-14",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
@@ -14,110 +14,110 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-29&enddt=2026-12-13",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-30&enddt=2026-12-14",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 163 ms"
+      "detail": "HTTP 200, 59 KB in 180 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-29&enddt=2026-12-13&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-30&enddt=2026-12-14&from=100",
       "ok": true,
-      "detail": "HTTP 200, 49 KB in 78 ms"
+      "detail": "HTTP 200, 49 KB in 164 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 147 ms"
+      "detail": "HTTP 200, 148 KB in 74 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 100 ms"
+      "detail": "HTTP 200, 156 KB in 77 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 92 ms"
+      "detail": "HTTP 200, 153 KB in 60 ms"
     },
     {
-      "name": "Guidewire Software, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000080/index.json",
+      "name": "Planet Labs PBC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 111 ms"
+      "detail": "HTTP 200, 1 KB in 82 ms"
     },
     {
-      "name": "Guidewire Software, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000080/gwreex991earningsrelease10.htm",
+      "name": "Planet Labs PBC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 289 KB in 95 ms"
+      "detail": "HTTP 200, 1,130 KB in 79 ms"
     },
     {
-      "name": "RH filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136259/index.json",
+      "name": "Blue Bird Corp filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 88 ms"
+      "detail": "HTTP 200, 1 KB in 68 ms"
     },
     {
-      "name": "RH press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136259/rh-ex99d1.htm",
+      "name": "Blue Bird Corp press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/a2026q4resultsreleaseex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 7 KB in 100 ms"
+      "detail": "HTTP 200, 301 KB in 67 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 148 ms"
+      "detail": "HTTP 200, 3,175 KB in 529 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 164 ms"
+      "detail": "HTTP 200, 4,447 KB in 171 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 151 ms"
+      "detail": "HTTP 200, 2,745 KB in 124 ms"
     },
     {
-      "name": "Guidewire Software, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001528396.json",
+      "name": "Planet Labs PBC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001836833.json",
       "ok": true,
-      "detail": "HTTP 200, 3,582 KB in 699 ms"
+      "detail": "HTTP 200, 1,303 KB in 139 ms"
     },
     {
-      "name": "RH company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001528849.json",
+      "name": "Blue Bird Corp company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001589526.json",
       "ok": true,
-      "detail": "HTTP 200, 3,155 KB in 743 ms"
+      "detail": "HTTP 200, 2,692 KB in 150 ms"
     },
     {
       "name": "NVIDIA CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
       "ok": true,
-      "detail": "HTTP 200, 4,049 KB in 163 ms"
+      "detail": "HTTP 200, 4,049 KB in 94 ms"
     }
   ],
   "files": [
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001045810.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001528396.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001528849.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001589526.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001836833.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "www.sec.gov_Archives_edgar_data_1528396_000152839626000080_gwreex991earningsrelease10.htm",
-    "www.sec.gov_Archives_edgar_data_1528396_000152839626000080_index.json",
-    "www.sec.gov_Archives_edgar_data_1528849_000110465926136259_index.json",
-    "www.sec.gov_Archives_edgar_data_1528849_000110465926136259_rh-ex99d1.htm"
+    "www.sec.gov_Archives_edgar_data_1589526_000158952626000068_a2026q4resultsreleaseex991.htm",
+    "www.sec.gov_Archives_edgar_data_1589526_000158952626000068_index.json",
+    "www.sec.gov_Archives_edgar_data_1836833_000119312526493171_index.json",
+    "www.sec.gov_Archives_edgar_data_1836833_000119312526493171_pl-ex99_1.htm"
   ]
 }
