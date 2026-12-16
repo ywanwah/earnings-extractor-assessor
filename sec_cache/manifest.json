@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-15T23:43:06+08:00",
+  "fetched_at": "2026-12-16T17:29:11+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-01",
-    "end": "2026-12-15",
+    "start": "2026-12-02",
+    "end": "2026-12-16",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
@@ -14,110 +14,110 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-01&enddt=2026-12-15",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-16",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 154 ms"
+      "detail": "HTTP 200, 59 KB in 72 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-01&enddt=2026-12-15&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-16&from=100",
       "ok": true,
-      "detail": "HTTP 200, 57 KB in 656 ms"
+      "detail": "HTTP 200, 49 KB in 42 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 113 ms"
+      "detail": "HTTP 200, 148 KB in 69 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 73 ms"
+      "detail": "HTTP 200, 156 KB in 37 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 62 ms"
+      "detail": "HTTP 200, 153 KB in 43 ms"
     },
     {
-      "name": "HENNESSY ADVISORS INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1145255/000143774926039251/index.json",
+      "name": "Citius Pharmaceuticals, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026126487/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 157 ms"
+      "detail": "HTTP 200, 1 KB in 92 ms"
     },
     {
-      "name": "HENNESSY ADVISORS INC filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1145255/000143774926039251/0001437749-26-039251-index.htm",
+      "name": "Citius Pharmaceuticals, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026126487/ea031442401ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 189 ms"
+      "detail": "HTTP 200, 18 KB in 145 ms"
     },
     {
-      "name": "HENNESSY ADVISORS INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1145255/000143774926039251/ex_1054645.htm",
+      "name": "Edesa Biotech, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/index.json",
       "ok": true,
-      "detail": "HTTP 200, 52 KB in 113 ms"
+      "detail": "HTTP 200, 1 KB in 43 ms"
     },
     {
-      "name": "J.Jill, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1687932/000119312526491533/index.json",
+      "name": "Edesa Biotech, Inc. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/0001171843-26-008070-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 316 ms"
+      "detail": "HTTP 200, 10 KB in 53 ms"
     },
     {
-      "name": "J.Jill, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1687932/000119312526491533/jill-ex99_1.htm",
+      "name": "Edesa Biotech, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/exh_991.htm",
       "ok": true,
-      "detail": "HTTP 200, 772 KB in 145 ms"
+      "detail": "HTTP 200, 43 KB in 305 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 221 ms"
+      "detail": "HTTP 200, 3,175 KB in 62 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 154 ms"
+      "detail": "HTTP 200, 4,447 KB in 70 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 241 ms"
+      "detail": "HTTP 200, 2,745 KB in 59 ms"
     },
     {
-      "name": "HENNESSY ADVISORS INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001145255.json",
+      "name": "Citius Pharmaceuticals, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001506251.json",
       "ok": true,
-      "detail": "HTTP 200, 1,937 KB in 1261 ms"
+      "detail": "HTTP 200, 1,570 KB in 173 ms"
     },
     {
-      "name": "J.Jill, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001687932.json",
+      "name": "Edesa Biotech, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001540159.json",
       "ok": true,
-      "detail": "HTTP 200, 1,510 KB in 369 ms"
+      "detail": "HTTP 200, 1,530 KB in 203 ms"
     }
   ],
   "files": [
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001145255.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001506251.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001540159.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001687932.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "www.sec.gov_Archives_edgar_data_1145255_000143774926039251_0001437749-26-039251-index.htm",
-    "www.sec.gov_Archives_edgar_data_1145255_000143774926039251_ex_1054645.htm",
-    "www.sec.gov_Archives_edgar_data_1145255_000143774926039251_index.json",
-    "www.sec.gov_Archives_edgar_data_1687932_000119312526491533_index.json",
-    "www.sec.gov_Archives_edgar_data_1687932_000119312526491533_jill-ex99_1.htm"
+    "www.sec.gov_Archives_edgar_data_1506251_000121390026126487_ea031442401ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_1506251_000121390026126487_index.json",
+    "www.sec.gov_Archives_edgar_data_1540159_000117184326008070_0001171843-26-008070-index.htm",
+    "www.sec.gov_Archives_edgar_data_1540159_000117184326008070_exh_991.htm",
+    "www.sec.gov_Archives_edgar_data_1540159_000117184326008070_index.json"
   ]
 }
