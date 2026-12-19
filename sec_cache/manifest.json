@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-18T08:59:53+08:00",
+  "fetched_at": "2026-12-19T08:23:50+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-03",
-    "end": "2026-12-17",
+    "start": "2026-12-04",
+    "end": "2026-12-18",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
@@ -14,110 +14,110 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-03&enddt=2026-12-17",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-04&enddt=2026-12-18",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 342 ms"
+      "detail": "HTTP 200, 59 KB in 64 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-03&enddt=2026-12-17&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-04&enddt=2026-12-18&from=100",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 377 ms"
+      "detail": "HTTP 200, 44 KB in 42 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 113 ms"
+      "detail": "HTTP 200, 148 KB in 42 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 62 ms"
+      "detail": "HTTP 200, 156 KB in 27 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 76 ms"
+      "detail": "HTTP 200, 153 KB in 32 ms"
     },
     {
-      "name": "SailPoint, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/index.json",
+      "name": "CINTAS CORP filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000052/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 153 ms"
+      "detail": "HTTP 200, 1 KB in 82 ms"
     },
     {
-      "name": "SailPoint, Inc. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/0001628280-26-077803-index.htm",
+      "name": "CINTAS CORP press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000052/ex992026-11x30.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 89 ms"
+      "detail": "HTTP 200, 342 KB in 72 ms"
     },
     {
-      "name": "SailPoint, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/sailpointinc-20261031x991x.htm",
+      "name": "THOR INDUSTRIES INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/730263/000073026326000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 446 KB in 197 ms"
+      "detail": "HTTP 200, 4 KB in 57 ms"
     },
     {
-      "name": "Bambusa Therapeutics, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/2044950/000162828026078023/index.json",
+      "name": "THOR INDUSTRIES INC filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/730263/000073026326000038/0000730263-26-000038-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 362 ms"
+      "detail": "HTTP 200, 19 KB in 29 ms"
     },
     {
-      "name": "Bambusa Therapeutics, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/2044950/000162828026078023/ex991-bambusaxq32026quarte.htm",
+      "name": "THOR INDUSTRIES INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/730263/000073026326000038/thoq1fy27-earningsrelease.htm",
       "ok": true,
-      "detail": "HTTP 200, 75 KB in 245 ms"
+      "detail": "HTTP 200, 223 KB in 31 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 86 ms"
+      "detail": "HTTP 200, 3,175 KB in 39 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 103 ms"
+      "detail": "HTTP 200, 4,447 KB in 32 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 78 ms"
+      "detail": "HTTP 200, 2,745 KB in 31 ms"
     },
     {
-      "name": "SailPoint, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002030781.json",
+      "name": "CINTAS CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723254.json",
       "ok": true,
-      "detail": "HTTP 200, 437 KB in 267 ms"
+      "detail": "HTTP 200, 3,412 KB in 109 ms"
     },
     {
-      "name": "Bambusa Therapeutics, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002044950.json",
+      "name": "THOR INDUSTRIES INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000730263.json",
       "ok": true,
-      "detail": "HTTP 200, 78 KB in 569 ms"
+      "detail": "HTTP 200, 3,450 KB in 34 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000723254.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000730263.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0002030781.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0002044950.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "www.sec.gov_Archives_edgar_data_2030781_000162828026077803_0001628280-26-077803-index.htm",
-    "www.sec.gov_Archives_edgar_data_2030781_000162828026077803_index.json",
-    "www.sec.gov_Archives_edgar_data_2030781_000162828026077803_sailpointinc-20261031x991x.htm",
-    "www.sec.gov_Archives_edgar_data_2044950_000162828026078023_ex991-bambusaxq32026quarte.htm",
-    "www.sec.gov_Archives_edgar_data_2044950_000162828026078023_index.json"
+    "www.sec.gov_Archives_edgar_data_723254_000072325426000052_ex992026-11x30.htm",
+    "www.sec.gov_Archives_edgar_data_723254_000072325426000052_index.json",
+    "www.sec.gov_Archives_edgar_data_730263_000073026326000038_0000730263-26-000038-index.htm",
+    "www.sec.gov_Archives_edgar_data_730263_000073026326000038_index.json",
+    "www.sec.gov_Archives_edgar_data_730263_000073026326000038_thoq1fy27-earningsrelease.htm"
   ]
 }
