@@ -1,104 +1,105 @@
 {
-  "fetched_at": "2026-12-21T08:44:11+08:00",
+  "fetched_at": "2026-12-22T10:38:47+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-06",
-    "end": "2026-12-20",
+    "start": "2026-12-07",
+    "end": "2026-12-21",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
   "requests": 14,
-  "answered": 13,
+  "answered": 14,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-06&enddt=2026-12-20",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-07&enddt=2026-12-21",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 459 ms"
+      "detail": "HTTP 200, 59 KB in 81 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-06&enddt=2026-12-20&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-07&enddt=2026-12-21&from=100",
       "ok": true,
-      "detail": "HTTP 200, 42 KB in 111 ms"
+      "detail": "HTTP 200, 45 KB in 45 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 152 ms"
+      "detail": "HTTP 200, 148 KB in 58 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 143 ms"
+      "detail": "HTTP 200, 156 KB in 40 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 124 ms"
+      "detail": "HTTP 200, 153 KB in 42 ms"
     },
     {
-      "name": "JACK IN THE BOX INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/807882/000080788226000109/index.json",
+      "name": "FREQUENCY ELECTRONICS INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/39020/000118518526005898/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 107 ms"
+      "detail": "HTTP 200, 1 KB in 71 ms"
     },
     {
-      "name": "JACK IN THE BOX INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/807882/000080788226000109/ex991-q426earningsrelease.htm",
+      "name": "FREQUENCY ELECTRONICS INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/39020/000118518526005898/feimex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 421 KB in 234 ms"
+      "detail": "HTTP 200, 47 KB in 41 ms"
     },
     {
-      "name": "CROSS TIMBERS ROYALTY TRUST filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/index.json",
+      "name": "ENNIS, INC. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 475 ms"
+      "detail": "HTTP 200, 1 KB in 53 ms"
     },
     {
-      "name": "CROSS TIMBERS ROYALTY TRUST press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/crt-ex99_1.htm",
+      "name": "ENNIS, INC. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/ebf-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 37 KB in 78 ms"
+      "detail": "HTTP 200, 386 KB in 59 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 193 ms"
+      "detail": "HTTP 200, 3,175 KB in 62 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 313 ms"
+      "detail": "HTTP 200, 4,447 KB in 75 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 215 ms"
+      "detail": "HTTP 200, 2,745 KB in 52 ms"
     },
     {
-      "name": "JACK IN THE BOX INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000807882.json",
+      "name": "FREQUENCY ELECTRONICS INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000039020.json",
       "ok": true,
-      "detail": "HTTP 200, 4,258 KB in 1381 ms"
+      "detail": "HTTP 200, 2,557 KB in 558 ms"
     },
     {
-      "name": "CROSS TIMBERS ROYALTY TRUST company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000881787.json",
-      "ok": false,
-      "detail": "HTTP 404 from data.sec.gov: the address was not found"
+      "name": "ENNIS, INC. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000033002.json",
+      "ok": true,
+      "detail": "HTTP 200, 3,207 KB in 67 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000807882.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000033002.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000039020.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
@@ -107,9 +108,9 @@
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "www.sec.gov_Archives_edgar_data_807882_000080788226000109_ex991-q426earningsrelease.htm",
-    "www.sec.gov_Archives_edgar_data_807882_000080788226000109_index.json",
-    "www.sec.gov_Archives_edgar_data_881787_000119312526502649_crt-ex99_1.htm",
-    "www.sec.gov_Archives_edgar_data_881787_000119312526502649_index.json"
+    "www.sec.gov_Archives_edgar_data_33002_000119312526504523_ebf-ex99_1.htm",
+    "www.sec.gov_Archives_edgar_data_33002_000119312526504523_index.json",
+    "www.sec.gov_Archives_edgar_data_39020_000118518526005898_feimex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_39020_000118518526005898_index.json"
   ]
 }
