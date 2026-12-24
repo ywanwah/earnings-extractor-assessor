@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T09:23:16+08:00",
+  "fetched_at": "2026-12-24T09:54:52+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,79 +16,79 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-09&enddt=2026-12-23",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 118 ms"
+      "detail": "HTTP 200, 59 KB in 68 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-09&enddt=2026-12-23&from=100",
       "ok": true,
-      "detail": "HTTP 200, 35 KB in 138 ms"
+      "detail": "HTTP 200, 35 KB in 27 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 48 ms"
+      "detail": "HTTP 200, 148 KB in 23 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 41 ms"
+      "detail": "HTTP 200, 156 KB in 20 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 19 ms"
+      "detail": "HTTP 200, 153 KB in 22 ms"
     },
     {
       "name": "CULP INC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/723603/000119312526492065/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 100 ms"
+      "detail": "HTTP 200, 1 KB in 210 ms"
     },
     {
       "name": "CULP INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/723603/000119312526492065/culp-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 1,435 KB in 170 ms"
+      "detail": "HTTP 200, 1,435 KB in 362 ms"
     },
     {
       "name": "CROSS TIMBERS ROYALTY TRUST filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 99 ms"
+      "detail": "HTTP 200, 1 KB in 87 ms"
     },
     {
       "name": "CROSS TIMBERS ROYALTY TRUST press release",
       "url": "https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/crt-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 37 KB in 77 ms"
+      "detail": "HTTP 200, 37 KB in 218 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 36 ms"
+      "detail": "HTTP 200, 3,175 KB in 84 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 30 ms"
+      "detail": "HTTP 200, 4,447 KB in 33 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 30 ms"
+      "detail": "HTTP 200, 2,745 KB in 42 ms"
     },
     {
       "name": "CULP INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723603.json",
       "ok": true,
-      "detail": "HTTP 200, 3,228 KB in 53 ms"
+      "detail": "HTTP 200, 3,228 KB in 339 ms"
     },
     {
       "name": "CROSS TIMBERS ROYALTY TRUST company facts",
