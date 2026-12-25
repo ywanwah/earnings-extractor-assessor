@@ -1,104 +1,111 @@
 {
-  "fetched_at": "2026-12-24T09:54:52+08:00",
+  "fetched_at": "2026-12-25T09:16:06+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-09",
-    "end": "2026-12-23",
+    "start": "2026-12-10",
+    "end": "2026-12-24",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 14,
-  "answered": 13,
+  "requests": 15,
+  "answered": 15,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-09&enddt=2026-12-23",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-10&enddt=2026-12-24",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 68 ms"
+      "detail": "HTTP 200, 60 KB in 119 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-09&enddt=2026-12-23&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-10&enddt=2026-12-24&from=100",
       "ok": true,
-      "detail": "HTTP 200, 35 KB in 27 ms"
+      "detail": "HTTP 200, 22 KB in 237 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 23 ms"
+      "detail": "HTTP 200, 148 KB in 151 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 20 ms"
+      "detail": "HTTP 200, 156 KB in 39 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 22 ms"
+      "detail": "HTTP 200, 153 KB in 39 ms"
     },
     {
-      "name": "CULP INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/723603/000119312526492065/index.json",
+      "name": "Carnival Corp Ltd. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 210 ms"
+      "detail": "HTTP 200, 1 KB in 69 ms"
     },
     {
-      "name": "CULP INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/723603/000119312526492065/culp-ex99_1.htm",
+      "name": "Carnival Corp Ltd. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/0000815097-26-000121-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 1,435 KB in 362 ms"
+      "detail": "HTTP 200, 10 KB in 78 ms"
     },
     {
-      "name": "CROSS TIMBERS ROYALTY TRUST filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/index.json",
+      "name": "Carnival Corp Ltd. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 87 ms"
+      "detail": "HTTP 200, 415 KB in 84 ms"
     },
     {
-      "name": "CROSS TIMBERS ROYALTY TRUST press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/crt-ex99_1.htm",
+      "name": "NIKE, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/index.json",
       "ok": true,
-      "detail": "HTTP 200, 37 KB in 218 ms"
+      "detail": "HTTP 200, 2 KB in 131 ms"
+    },
+    {
+      "name": "NIKE, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+      "ok": true,
+      "detail": "HTTP 200, 412 KB in 140 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 84 ms"
+      "detail": "HTTP 200, 3,175 KB in 60 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 33 ms"
+      "detail": "HTTP 200, 4,447 KB in 76 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 42 ms"
+      "detail": "HTTP 200, 2,745 KB in 51 ms"
     },
     {
-      "name": "CULP INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723603.json",
+      "name": "Carnival Corp Ltd. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000815097.json",
       "ok": true,
-      "detail": "HTTP 200, 3,228 KB in 339 ms"
+      "detail": "HTTP 200, 2,706 KB in 52 ms"
     },
     {
-      "name": "CROSS TIMBERS ROYALTY TRUST company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000881787.json",
-      "ok": false,
-      "detail": "HTTP 404 from data.sec.gov: the address was not found"
+      "name": "NIKE, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320187.json",
+      "ok": true,
+      "detail": "HTTP 200, 2,979 KB in 48 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000723603.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000320187.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000815097.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
@@ -107,9 +114,10 @@
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "www.sec.gov_Archives_edgar_data_723603_000119312526492065_culp-ex99_1.htm",
-    "www.sec.gov_Archives_edgar_data_723603_000119312526492065_index.json",
-    "www.sec.gov_Archives_edgar_data_881787_000119312526502649_crt-ex99_1.htm",
-    "www.sec.gov_Archives_edgar_data_881787_000119312526502649_index.json"
+    "www.sec.gov_Archives_edgar_data_320187_000032018726000222_index.json",
+    "www.sec.gov_Archives_edgar_data_320187_000032018726000222_q2fy27exhibit991er.htm",
+    "www.sec.gov_Archives_edgar_data_815097_000081509726000121_0000815097-26-000121-index.htm",
+    "www.sec.gov_Archives_edgar_data_815097_000081509726000121_a20264qearningsrelease8-k.htm",
+    "www.sec.gov_Archives_edgar_data_815097_000081509726000121_index.json"
   ]
 }
